@@ -49,7 +49,7 @@
 
 - Xcode 
 
-  颜色主题选择： Preferences-->Fonts & Colors-->Add-->Midnight，所有文字字号13。[其他主题替换](https://github.com/tursunovic/xcode-themes)。
+  颜色主题选择： Preferences-->Fonts & Colors-->Add-->Midnight，所有字号13。[主题替换](https://github.com/tursunovic/xcode-themes)。
 
   可以通过Preferences-->Key Bindings定制自己的快捷键。我的快捷键通常设为：
 
@@ -63,6 +63,6 @@
 
   command+R 运行；
 
-- PythonIDE ：[PyCharm](https://www.jetbrains.com/pycharm/)（经常需要使用pyhton写脚本做数据拉取、字符串解析、网络请求压测等）
+- PythonIDE ：[PyCharm](https://www.jetbrains.com/pycharm/)（使用pyhton写脚本做数据拉取、字符串解析、网络请求压测等）
 
 - [Sublime Text](https://www.sublimetext.com/) 最爱的文本编辑器
