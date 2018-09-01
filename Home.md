@@ -47,7 +47,7 @@
 
 - [Hyper](https://github.com/zeit/hyper)  命令行，开采中...
 
-- Xcode 
+- [Xcode](https://developer.apple.com/xcode/) 
 
   主题选择： Preferences->Fonts&Colors->Add->Midnight，所有字号13。[主题替换](https://github.com/tursunovic/xcode-themes)。
 
