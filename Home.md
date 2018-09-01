@@ -49,9 +49,9 @@
 
 - Xcode 
 
-  颜色主题选择： Preferences-->Fonts & Colors-->Add-->Midnight，所有文字字号13。[其他主题替换](https://github.com/tursunovic/xcode-themes)。
+  主题选择： Preferences->Fonts&Colors->Add->Midnight，所有字号13。[主题替换](https://github.com/tursunovic/xcode-themes)。
 
-  可以通过Preferences-->Key Bindings定制自己的快捷键。我的快捷键通常设为：
+  可以通过Preferences->Key Bindings定制自己的快捷键。我的快捷键通常设为：
 
   调试执行下一句 Step Over 设为 F1；
 
