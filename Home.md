@@ -1,6 +1,6 @@
 # 开发类软件
 
-- zsh+iTerm2 命令行（https://ohmyz.sh/ 和 https://www.iterm2.com/）
+- zsh+iTerm2 命令行（[zsh](https://ohmyz.sh/) 和 [iTerm2](https://www.iterm2.com/)）
 
   提供Git目录高亮；提供历史命令匹配，输入几个字母，再通过上下键即可快速输入以往命令；提供url直跳，按住command，然后直接在不选择url的情况下，点击url完成直跳；设置登录远端机等等。
 
@@ -80,8 +80,8 @@
 
   安装wget： brew install wget
 
-- SecureCRT 跳板机远程登录 [Mac破解版](http://www.sdifen.com/securecrt804.html)
+- [SecureCRT For Mac](http://www.sdifen.com/securecrt804.html) 跳板机远程登录 
 
-- GoLand GoIDE https://www.jetbrains.com/go/
+- [GoLand](https://www.jetbrains.com/go/) GoIDE 
 
-- Dash 涉及所有编程技术的接口合集，只要你硬盘够大，还是很有用的~ https://kapeli.com/dash
+- [Dash](https://kapeli.com/dash) 涉及所有编程技术的接口合集，只要你硬盘够大，还是很有用的~ 
