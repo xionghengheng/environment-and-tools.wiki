@@ -115,7 +115,7 @@
 # Mac工具
 
 - [Alfred](https://www.alfredapp.com/) 快速查找Mac所有App、文件
-- [印象笔记][https://www.yinxiang.com/] 笔记工具
+- [印象笔记](https://www.yinxiang.com/) 笔记工具
 - [Manico](https://manico.im/) App快速切换工具
-- [Paste][https://pasteapp.me/] 高级剪切板
+- [Paste](https://pasteapp.me/) 高级剪切板
 
