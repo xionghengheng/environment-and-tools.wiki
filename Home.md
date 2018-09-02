@@ -82,11 +82,40 @@
 
 - [SecureCRT For Mac](http://www.sdifen.com/securecrt804.html) 跳板机远程登录 
 
+- [Beyond Compare](https://www.scootersoftware.com/download.php) 图形化代码diff工具
+
 - [GoLand](https://www.jetbrains.com/go/) GoIDE 
 
 - [Dash](https://kapeli.com/dash) 涉及所有编程技术的接口合集，只要你硬盘够大，还是很有用的~ 
 
 - [iosutil](https://github.com/xionghengheng/iosutil) 使用命令行快速从IOS手机导出/导入文件、安装IPA包以及查看crash等，和pp助手、itools说拜拜。
 
+- [HandShaker](http://bbs.smartisan.com/forum-135-1.html) Mac平台下的Android文件传输工具，不过我个人都是用的Adb
+
+- [FeHelper](https://github.com/zxlie/FeHelper) 一款优秀的chorme插件，集合了各种编解码工具，json可视化工具。
+
+- [Charles](https://www.charlesproxy.com/) Mac下最好用的应用层抓包工具，具体使用参见我的blog~
+
+- [WireShark](https://www.wireshark.org/) 彻底看清底层协议握手、传包流程
+
+- [PostMan](https://www.getpostman.com/) web开发必备工具，可以模拟各种http请求，随意拼接参数，并能看到服务返回数据
+
+- [掘金](https://juejin.im/) Chorme插件 github热榜还是有点用的~ 
+
 # 流程设计软件
+
+- [MindNode](https://mindnode.com/) 思维脑图软件，程序员必备，主要使用这款软件，比Xmind要流畅很多
+- [Xmind](https://www.xmind.cn/) 最早使用的脑图软件，支持平台较多
+- [幕布](https://mubu.com/) 根据提纲一键生成脑图
+- [starUML](http://staruml.io/) 程序时序图绘制利器
+- [Typora](https://www.typora.io/) Mac下最好MarkDown编辑器
+- [Gliffy](https://go.gliffy.com/go/html5/launch)  简单流程图绘制，Chorme插件
+- [OmniGraffle](https://www.omnigroup.com/omnigraffle/) 复杂流程图绘制工具
+
 # Mac工具
+
+- [Alfred](https://www.alfredapp.com/) 快速查找Mac所有App、文件
+- [印象笔记][https://www.yinxiang.com/] 笔记工具
+- [Manico](https://manico.im/) App快速切换工具
+- [Paste][https://pasteapp.me/] 高级剪切板
+
