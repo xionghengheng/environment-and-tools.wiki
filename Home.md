@@ -118,4 +118,5 @@
 - [印象笔记](https://www.yinxiang.com/) 笔记工具
 - [Manico](https://manico.im/) App快速切换工具
 - [Paste](https://pasteapp.me/) 高级剪切板
+- [IINA](https://lhc70000.github.io/iina/) 视频播放软件
 
