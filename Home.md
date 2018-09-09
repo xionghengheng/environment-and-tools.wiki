@@ -120,3 +120,6 @@
 - [Paste](https://pasteapp.me/) 高级剪切板
 - [IINA](https://lhc70000.github.io/iina/) 视频播放软件
 
+# 其他
+
+- [Latex在线简历制作](https://www.overleaf.com/) 简约风简历制作~(ShareLaTeX和overleaf已合并)
