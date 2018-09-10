@@ -123,3 +123,5 @@
 # 其他
 
 - [Latex在线简历制作](https://www.overleaf.com/) 简约风简历制作~(ShareLaTeX和overleaf已合并)
+- [Max&IOS最新系统体验](https://ibeta.me/) 最新苹果系统体验
+
